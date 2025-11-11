@@ -79,3 +79,7 @@ Evaluation Metrics:
 ✅ Models revealed features with highest impact on pricing (amenities, beds, location)  
 ✅ Dashboards enable investors to compare *ROI vs. property value*
 
+## 📜 License
+⚠️ For academic and learning use only.
+
+
